@@ -52,5 +52,5 @@ I currently work as a full-stack developer at CERS, where I have focused on deve
 
 You can reach me at:
 
-- Email: [joao.gh61@gmail.com](joao.gh61@gmail.com)
+- Email: [joao.gh61@gmail.com](joao.henriqueg.tech@gmail.com)
 - LinkedIn: [João Henrique](https://www.linkedin.com/in/joão-henrique-b59041185/)
